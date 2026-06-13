@@ -88,8 +88,8 @@ const config: Config = {
           label: '📖 玩家指南',
         },
         {
-          href: 'https://discord.gg/starshinemc',
-          label: '💬 Discord',
+          href: 'https://qm.qq.com/q/UXqNQRFDWg',
+          label: '💬 QQ 群',
           position: 'right',
         },
         {
@@ -123,8 +123,8 @@ const config: Config = {
               href: 'http://your-server-ip:8123',
             },
             {
-              label: 'Discord 社区',
-              href: 'https://discord.gg/starshinemc',
+              label: 'QQ 群',
+              href: 'https://qm.qq.com/q/UXqNQRFDWg',
             },
           ],
         },
