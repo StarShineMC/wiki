@@ -1,0 +1,87 @@
+---
+sidebar_position: 3
+---
+
+# 🏠 领地系统（Dominion）
+
+使用 Dominion 插件保护你的建筑和区域，防止被破坏。
+
+---
+
+## 🎯 领地创建与管理
+
+| 指令 | 说明 | 示例 |
+|------|------|------|
+| `/region create <名称>` | 创建领地（站在区域内执行） | `/region create 我的家` |
+| `/region claim <名称>` | 领取/激活领地保护 | `/region claim 我的家` |
+| `/region delete <名称>` | 删除领地 | `/region delete 我的家` |
+| `/region info` | 查看当前所在领地信息 | - |
+| `/region info <名称>` | 查看指定领地信息 | `/region info 我的家` |
+| `/region list` | 查看你所有领地列表 | - |
+| `/region resize <名称> <新半径>` | 调整领地大小 | `/region resize 我的家 50` |
+| `/region teleport <名称>` | 传送到领地中心 | `/region teleport 我的家` |
+
+---
+
+## 👥 成员管理
+
+| 指令 | 说明 | 示例 |
+|------|------|------|
+| `/region invite <领地> <玩家>` | 邀请玩家进入领地 | `/region invite 我的家 Steve` |
+| `/region uninvite <领地> <玩家>` | 取消玩家邀请 | `/region uninvite 我的家 Steve` |
+| `/region addmember <领地> <玩家>` | 添加领地成员 | `/region addmember 我的家 Steve` |
+| `/region removemember <领地> <玩家>` | 移除领地成员 | `/region removemember 我的家 Steve` |
+
+---
+
+## 🚫 方块保护
+
+| 指令 | 说明 | 示例 |
+|------|------|------|
+| `/protection protect` | 保护准星指向的方块 | - |
+| `/protection remove` | 取消方块保护 | - |
+| `/protection info` | 查看方块保护信息 | - |
+
+---
+
+## 📋 领地权限说明
+
+| 权限等级 | 说明 |
+|----------|------|
+| **所有者 (Owner)** | 完全控制领地，可管理成员和设置 |
+| **成员 (Member)** | 可在领地内建造和使用容器 |
+| **访客 (Visitor)** | 仅可进入，不能建造或破坏 |
+
+---
+
+## 📝 使用示例
+
+```bash
+# 创建并领取领地
+/region create 我的基地
+/region claim 我的基地
+
+# 邀请朋友
+/region invite 我的基地 Steve
+
+# 查看领地信息
+/region info
+
+# 调整领地大小
+/region resize 我的基地 50
+
+# 传送到领地
+/region teleport 我的基地
+```
+
+:::tip 创建领地步骤
+1. 站在你想保护的区域**中心**
+2. 执行 `/region create 领地名`
+3. 执行 `/region claim 领地名` 激活保护
+:::
+
+:::warning 注意
+- 领地创建后需要 `claim` 才能生效
+- 默认领地大小可能有限制，请咨询服主
+- 领地可能需要消耗游戏币，请咨询服主了解经济系统
+:::
