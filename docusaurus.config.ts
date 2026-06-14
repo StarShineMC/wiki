@@ -93,7 +93,7 @@ const config: Config = {
           position: 'right',
         },
         {
-          href: 'https://github.com/starshinemc/starshine-docs',
+          href: 'https://github.com/StarShineMC/wiki',
           label: 'GitHub',
           position: 'right',
         },
@@ -133,7 +133,7 @@ const config: Config = {
           items: [
             {
               label: 'GitHub',
-              href: 'https://github.com/starshinemc/starshine-docs',
+              href: 'https://github.com/StarShineMC/wiki',
             },
             {
               label: 'MCBBS',
